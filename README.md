@@ -134,7 +134,7 @@ This approach makes the app:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/mind-box.git
+git clone https://github.com/marwan-gharib/mind-box.git
 
 # Navigate to project directory
 cd mind-box
@@ -178,7 +178,7 @@ flutter run
 **Marwan Gharib**
 Flutter Developer & Programmer
 
-* GitHub: [https://github.com/Marwan-Ghareeb](https://github.com/MarwanGhareeb)
+* GitHub: [https://github.com/marwan-gharib](https://github.com/marwan-gharib)
 * LinkedIn: [www.linkedin.com/in/marwan-gharib](https://www.linkedin.com/in/marwan-gharib)
 
 ---
